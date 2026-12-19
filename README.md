@@ -1,4 +1,4 @@
-# 탤리 카운터 — Privacy Policy
+# 스마트 터치 카운터 — Privacy Policy
 
 https://himan98hkt-prog.github.io/tally-counter-privacy/
 
